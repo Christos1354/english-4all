@@ -1279,18 +1279,9 @@ function pickLang(){
   app.innerHTML=h;
 }
 function chooseLang(c){setLang(c);loadPack(c,RENDER)}
-function donateBtn(){return `<button class="heart" onclick="openDonate()" aria-label="${ct("donTitle").replace("💛 ","")}" title="${ct("donTitle").replace("💛 ","")}"><svg viewBox="0 0 32 30" width="31" height="29" aria-hidden="true"><defs><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF176"/><stop offset=".45" stop-color="#FFC400"/><stop offset="1" stop-color="#E69500"/></linearGradient></defs><path d="M16 29 C16 29 1.5 19.5 1.5 10 C1.5 5 5.3 1.5 9.6 1.5 C12.4 1.5 14.7 3 16 5.4 C17.3 3 19.6 1.5 22.4 1.5 C26.7 1.5 30.5 5 30.5 10 C30.5 19.5 16 29 16 29 Z" fill="url(#hg)" stroke="#B8860B" stroke-width="1.6" stroke-linejoin="round"/><path d="M8 6.5 C6 7 4.8 8.8 5 11" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" opacity=".8"/></svg></button>`}
+function donateBtn(){return ""}
 function langBtn(){const c=getLang()||"el",L=LANG_ALL.find(x=>x[0]===c)||LANG_ALL[0];return `<button class="langb" onclick="pickLang()" aria-label="Language"><span>🌐</span><b dir="auto">${L[2].split(" (")[0]}</b><span class="car">▾</span></button>`}
-function openDonate(){
-  const d=document.createElement("div");d.className="modal";d.id="modal";
-  d.innerHTML=`<div class="box" dir="auto"><h2 style="color:#b8860b">${ct("donTitle")}</h2><div>${ct("donText")}</div>
-  <a class="big paybtn pp" href="https://paypal.me/ChristosMagides" target="_blank" rel="noopener">PayPal</a>
-  <a class="big paybtn rv" href="https://revolut.me/christs5s2" target="_blank" rel="noopener">Revolut</a>
-  <div class="center" style="margin-top:14px;font-weight:700">${ct("donThanks")}</div>
-  <button class="big sec" style="margin-top:14px" onclick="closeModal()">${ct("close")}</button></div>`;
-  d.addEventListener("click",e=>{if(e.target===d)closeModal()});
-  document.body.appendChild(d);
-}
+function openDonate(){}
 function closeModal(){const m=document.getElementById("modal");if(m)m.remove()}
 
 /* ---------- Φωνή ανάγνωσης (κοινή για γραμματική και λεξιλόγιο) ---------- */

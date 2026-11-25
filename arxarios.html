@@ -305,17 +305,8 @@ function voiceList(){
 function setVoice(i){const v=enVoices()[i];if(!v)return;voice=v;VS.uri=v.voiceURI;vSave();voiceList();say(V_SAMPLE)}
 function setRate(r){VS.rate=r;vSave();voiceList();say(V_SAMPLE)}
 function closeModal(){const m=document.getElementById("modal");if(m)m.remove()}
-function openDonate(){
-  closeModal();const d=document.createElement("div");d.className="modal";d.id="modal";
-  d.innerHTML=`<div class="box" dir="auto"><h2 style="color:#b8860b">${t("dT")}</h2><div>${t("dX")}</div>
-  <a class="big paybtn pp" href="https://paypal.me/ChristosMagides" target="_blank" rel="noopener">PayPal</a>
-  <a class="big paybtn rv" href="https://revolut.me/christs5s2" target="_blank" rel="noopener">Revolut</a>
-  <div class="center" style="margin-top:14px;font-weight:700">${t("dTh")}</div>
-  <button class="big sec" style="margin-top:14px" onclick="closeModal()">${t("cl")}</button></div>`;
-  d.addEventListener("click",e=>{if(e.target===d)closeModal()});
-  document.body.appendChild(d);
-}
-function heart(){return `<button class="heart" onclick="openDonate()" aria-label="Donate"><svg viewBox="0 0 32 30" width="31" height="29" aria-hidden="true"><defs><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF176"/><stop offset=".45" stop-color="#FFC400"/><stop offset="1" stop-color="#E69500"/></linearGradient></defs><path d="M16 29 C16 29 1.5 19.5 1.5 10 C1.5 5 5.3 1.5 9.6 1.5 C12.4 1.5 14.7 3 16 5.4 C17.3 3 19.6 1.5 22.4 1.5 C26.7 1.5 30.5 5 30.5 10 C30.5 19.5 16 29 16 29 Z" fill="url(#hg)" stroke="#B8860B" stroke-width="1.6" stroke-linejoin="round"/></svg></button>`}
+function openDonate(){}
+function heart(){return ""}
 function topBar(back){return `<div class="top">${back?`<button class="back" onclick="home()">${t("home")}</button>`:langBtn()}<div class="tright"><div class="sz"><button onclick="fontSize(-2)" aria-label="${t("sm")}">A−</button><button onclick="fontSize(2)" aria-label="${t("bg")}">A+</button></div><button class="vbtn" onclick="openVoice()" aria-label="${t("voice")}">🗣️</button>${heart()}</div></div>`}
 function spk(x){return `<button class="spk" onclick='say(${JSON.stringify(x).replace(/'/g,"&#39;")})' aria-label="${t("lis1")}">🔊</button>`}
 function sayText(w){return w[3]||w[0]}
