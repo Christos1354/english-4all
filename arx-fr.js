@@ -12,7 +12,7 @@ nl:"Leçon suivante :",aq:"🔄 Refaire les exercices",al:"📖 Relire la leçon
 lis1:"Écouter",sm:"Lettres plus petites",bg:"Lettres plus grandes",voice:"Voix",vT:"🗣️ Voix de lecture",sp:"Vitesse de parole",
 s1:"🐢 Très lent",s2:"Lent",s3:"Normal",s4:"🐇 Rapide",vP:"Appuyez sur une voix pour l'écouter. La dernière choisie est gardée.",
 noV:"Aucune voix anglaise trouvée sur cet appareil.",cl:"Fermer",
-dT:"💛 Soutien",dX:"Cette application est gratuite pour tous, sans publicité. Si elle vous a aidé et que vous voulez qu'elle continue et grandisse, un petit don aide beaucoup.<br><br>Un geste d'amour, de l'abondance de votre cœur.",dTh:"Merci du fond du cœur 💛",
+dTh:"Merci du fond du cœur 💛",
 intro:"L'anglais à partir de zéro : 20 courtes leçons avec son, prononciation et exercices. Gratuit, sans inscription, sans publicité.",
 ver:"Novice – Débutant · L'anglais en 5 minutes · Version {0}"},
 t:["L'alphabet anglais","Les salutations","La politesse : s'il vous plaît, merci","Je me présente","Les nombres 0 – 10","Les nombres 11 – 1 000","Les couleurs","Les jours de la semaine","Les mois","La famille","Je suis, tu es (to be)","Mon, ton, son (my, your)","Les objets de la maison","Manger et boire","Les premiers verbes","Les questions : quoi, où, quand","L'heure","Les contraires : grand – petit","Phrases pour demander de l'aide","Mes premières phrases"],

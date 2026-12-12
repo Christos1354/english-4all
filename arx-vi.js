@@ -12,7 +12,7 @@ nl:"Bài tiếp theo:",aq:"🔄 Luyện tập lại",al:"📖 Đọc lại bài"
 lis1:"Nghe",sm:"Chữ nhỏ hơn",bg:"Chữ to hơn",voice:"Giọng đọc",vT:"🗣️ Giọng đọc",sp:"Tốc độ nói",
 s1:"🐢 Rất chậm",s2:"Chậm",s3:"Bình thường",s4:"🐇 Nhanh",vP:"Bấm vào một giọng để nghe. Giọng bạn bấm cuối cùng sẽ được giữ.",
 noV:"Không tìm thấy giọng tiếng Anh trên thiết bị này.",cl:"Đóng",
-dT:"💛 Ủng hộ",dX:"Ứng dụng này miễn phí cho mọi người, không có quảng cáo. Nếu nó giúp ích cho bạn và bạn muốn nó tiếp tục và phát triển, một khoản đóng góp nhỏ giúp rất nhiều.<br><br>Một hành động yêu thương, từ tấm lòng của bạn.",dTh:"Chân thành cảm ơn 💛",
+dTh:"Chân thành cảm ơn 💛",
 intro:"Tiếng Anh từ con số 0: 20 bài ngắn có âm thanh, phát âm và bài tập. Miễn phí, không cần đăng ký, không quảng cáo.",
 ver:"Novice – Người mới học · Tiếng Anh trong 5 phút · Phiên bản {0}"},
 t:["Bảng chữ cái tiếng Anh","Chào hỏi","Lịch sự: làm ơn, cảm ơn","Giới thiệu bản thân","Số 0 – 10","Số 11 – 1.000","Màu sắc","Các ngày trong tuần","Các tháng","Gia đình","Tôi là, bạn là (to be)","Của tôi, của bạn (my, your)","Đồ vật trong nhà","Đồ ăn và đồ uống","Những động từ đầu tiên","Câu hỏi: gì, ở đâu, khi nào","Giờ giấc","Từ trái nghĩa: to – nhỏ","Câu nói khi cần giúp đỡ","Những câu đầu tiên của tôi"],

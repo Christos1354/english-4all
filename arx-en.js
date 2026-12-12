@@ -12,7 +12,7 @@ nl:"Next lesson:",aq:"🔄 Practise again",al:"📖 Read the lesson again",hb:"�
 lis1:"Listen",sm:"Smaller letters",bg:"Bigger letters",voice:"Voice",vT:"🗣️ Reading voice",sp:"Speaking speed",
 s1:"🐢 Very slow",s2:"Slow",s3:"Normal",s4:"🐇 Fast",vP:"Tap a voice to hear it. The last one you tap is kept.",
 noV:"No English voices were found on this device.",cl:"Close",
-dT:"💛 Support",dX:"This app is free for everyone, with no ads. If it helped you and you want it to continue and grow, a small donation helps a lot.<br><br>An act of love, from the abundance of your heart.",dTh:"Thank you from the heart 💛",
+dTh:"Thank you from the heart 💛",
 intro:"English from zero: 20 short lessons with sound, pronunciation and practice. Free, no sign-up, no ads.",
 ver:"Novice – Beginner · English in 5 minutes · Version {0}"},
 t:["The English alphabet","Greetings","Being polite: please, thank you","Introducing yourself","Numbers 0 – 10","Numbers 11 – 1,000","Colours","Days of the week","Months","Family","I am, you are, he is (to be)","My, your, his","Things at home","Food and drink","First verbs","Questions: what, where, when","Telling the time","Opposites: big – small","Phrases for help","My first sentences"],

@@ -12,7 +12,7 @@ nl:"Nächste Lektion:",aq:"🔄 Noch einmal üben",al:"📖 Lektion noch einmal 
 lis1:"Anhören",sm:"Kleinere Schrift",bg:"Größere Schrift",voice:"Stimme",vT:"🗣️ Vorlesestimme",sp:"Sprechtempo",
 s1:"🐢 Sehr langsam",s2:"Langsam",s3:"Normal",s4:"🐇 Schnell",vP:"Tippen Sie auf eine Stimme, um sie zu hören. Die zuletzt gewählte bleibt.",
 noV:"Auf diesem Gerät wurden keine englischen Stimmen gefunden.",cl:"Schließen",
-dT:"💛 Unterstützung",dX:"Diese App ist für alle kostenlos und ohne Werbung. Wenn sie Ihnen geholfen hat und Sie möchten, dass sie weiter besteht und wächst, hilft eine kleine Spende sehr.<br><br>Eine Tat der Liebe, aus der Fülle Ihres Herzens.",dTh:"Herzlichen Dank 💛",
+dTh:"Herzlichen Dank 💛",
 intro:"Englisch von null: 20 kurze Lektionen mit Ton, Aussprache und Übungen. Kostenlos, ohne Anmeldung, ohne Werbung.",
 ver:"Novice – Anfänger · Englisch in 5 Minuten · Version {0}"},
 t:["Das englische Alphabet","Begrüßungen","Höflichkeit: bitte, danke","Ich stelle mich vor","Zahlen 0 – 10","Zahlen 11 – 1.000","Farben","Die Wochentage","Die Monate","Die Familie","Ich bin, du bist (to be)","Mein, dein, sein (my, your)","Dinge im Haus","Essen und Trinken","Die ersten Verben","Fragen: was, wo, wann","Die Uhrzeit","Gegenteile: groß – klein","Sätze für Hilfe","Meine ersten Sätze"],

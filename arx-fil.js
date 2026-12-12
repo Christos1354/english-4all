@@ -12,7 +12,7 @@ nl:"Susunod na aralin:",aq:"🔄 Magsanay ulit",al:"📖 Basahin ulit ang aralin
 lis1:"Makinig",sm:"Mas maliit na letra",bg:"Mas malaking letra",voice:"Boses",vT:"🗣️ Boses na nagbabasa",sp:"Bilis ng pagsasalita",
 s1:"🐢 Napakabagal",s2:"Mabagal",s3:"Karaniwan",s4:"🐇 Mabilis",vP:"Pindutin ang isang boses para marinig ito. Ang huling pinindot mo ang mananatili.",
 noV:"Walang nakitang boses sa Ingles sa device na ito.",cl:"Isara",
-dT:"💛 Suporta",dX:"Libre ang app na ito para sa lahat at walang ads. Kung nakatulong ito sa iyo at gusto mong magpatuloy at lumago ito, malaking tulong ang maliit na donasyon.<br><br>Isang gawa ng pagmamahal, mula sa kasaganaan ng iyong puso.",dTh:"Maraming salamat mula sa puso 💛",
+dTh:"Maraming salamat mula sa puso 💛",
 intro:"Ingles mula sa simula: 20 maikling aralin na may tunog, bigkas at pagsasanay. Libre, walang pag-sign up, walang ads.",
 ver:"Novice – Baguhan · Ingles sa 5 minuto · Bersyon {0}"},
 t:["Ang alpabetong Ingles","Pagbati","Paggalang: please, salamat","Pagpapakilala","Mga numero 0 – 10","Mga numero 11 – 1,000","Mga kulay","Mga araw ng linggo","Mga buwan","Ang pamilya","Ako ay, ikaw ay (to be)","Akin, iyo, kanya (my, your)","Mga gamit sa bahay","Pagkain at inumin","Mga unang pandiwa","Mga tanong: ano, saan, kailan","Ang oras","Magkasalungat: malaki – maliit","Mga pangungusap para humingi ng tulong","Mga una kong pangungusap"],

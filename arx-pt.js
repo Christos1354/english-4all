@@ -12,7 +12,7 @@ nl:"Próxima lição:",aq:"🔄 Praticar de novo",al:"📖 Reler a lição",hb:"
 lis1:"Ouvir",sm:"Letras menores",bg:"Letras maiores",voice:"Voz",vT:"🗣️ Voz de leitura",sp:"Velocidade da fala",
 s1:"🐢 Muito devagar",s2:"Devagar",s3:"Normal",s4:"🐇 Rápido",vP:"Toque numa voz para ouvi-la. Fica a última que você tocou.",
 noV:"Não foram encontradas vozes em inglês neste aparelho.",cl:"Fechar",
-dT:"💛 Apoio",dX:"Este aplicativo é gratuito para todos, sem anúncios. Se ele ajudou você e você quer que continue e cresça, uma pequena doação ajuda muito.<br><br>Um gesto de amor, da abundância do seu coração.",dTh:"Obrigado de coração 💛",
+dTh:"Obrigado de coração 💛",
 intro:"Inglês do zero: 20 lições curtas com som, pronúncia e prática. Grátis, sem cadastro, sem anúncios.",
 ver:"Novice – Iniciante · Inglês em 5 minutos · Versão {0}"},
 t:["O alfabeto inglês","Cumprimentos","Educação: por favor, obrigado","Eu me apresento","Números 0 – 10","Números 11 – 1.000","As cores","Os dias da semana","Os meses","A família","Eu sou / estou (to be)","Meu, seu, dele (my, your)","Coisas da casa","Comida e bebida","Os primeiros verbos","Perguntas: o quê, onde, quando","As horas","Opostos: grande – pequeno","Frases para pedir ajuda","Minhas primeiras frases"],

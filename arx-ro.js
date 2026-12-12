@@ -12,7 +12,7 @@ nl:"Lecția următoare:",aq:"🔄 Exerciții din nou",al:"📖 Recitește lecți
 lis1:"Ascultă",sm:"Litere mai mici",bg:"Litere mai mari",voice:"Voce",vT:"🗣️ Vocea de citire",sp:"Viteza vorbirii",
 s1:"🐢 Foarte încet",s2:"Încet",s3:"Normal",s4:"🐇 Repede",vP:"Apăsați pe o voce ca s-o ascultați. Rămâne ultima apăsată.",
 noV:"Nu s-au găsit voci în engleză pe acest dispozitiv.",cl:"Închide",
-dT:"💛 Sprijin",dX:"Această aplicație este gratuită pentru toți, fără reclame. Dacă v-a ajutat și vreți să continue și să crească, o mică donație ajută mult.<br><br>Un gest de iubire, din prisosul inimii dumneavoastră.",dTh:"Vă mulțumim din suflet 💛",
+dTh:"Vă mulțumim din suflet 💛",
 intro:"Engleză de la zero: 20 de lecții scurte cu sunet, pronunție și exerciții. Gratuit, fără înregistrare, fără reclame.",
 ver:"Novice – Începător · Engleză în 5 minute · Versiunea {0}"},
 t:["Alfabetul englez","Saluturi","Politețe: vă rog, mulțumesc","Mă prezint","Numere 0 – 10","Numere 11 – 1.000","Culori","Zilele săptămânii","Lunile","Familia","Eu sunt, tu ești (to be)","Meu, tău, lui (my, your)","Lucruri din casă","Mâncare și băutură","Primele verbe","Întrebări: ce, unde, când","Ora","Contrarii: mare – mic","Fraze pentru ajutor","Primele mele propoziții"],

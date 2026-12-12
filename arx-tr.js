@@ -12,7 +12,7 @@ nl:"Sonraki ders:",aq:"🔄 Tekrar alıştırma",al:"📖 Dersi tekrar oku",hb:"
 lis1:"Dinle",sm:"Daha küçük yazı",bg:"Daha büyük yazı",voice:"Ses",vT:"🗣️ Okuma sesi",sp:"Konuşma hızı",
 s1:"🐢 Çok yavaş",s2:"Yavaş",s3:"Normal",s4:"🐇 Hızlı",vP:"Dinlemek için bir sese dokunun. Son seçtiğiniz kalır.",
 noV:"Bu cihazda İngilizce ses bulunamadı.",cl:"Kapat",
-dT:"💛 Destek",dX:"Bu uygulama herkes için ücretsiz ve reklamsızdır. Size yardımcı olduysa ve devam edip büyümesini istiyorsanız, küçük bir bağış çok yardımcı olur.<br><br>Kalbinizin bolluğundan bir sevgi eylemi.",dTh:"Yürekten teşekkürler 💛",
+dTh:"Yürekten teşekkürler 💛",
 intro:"Sıfırdan İngilizce: sesli, telaffuzlu ve alıştırmalı 20 kısa ders. Ücretsiz, kayıt yok, reklam yok.",
 ver:"Novice – Başlangıç · 5 dakikada İngilizce · Sürüm {0}"},
 t:["İngiliz alfabesi","Selamlaşma","Kibarlık: lütfen, teşekkürler","Kendimi tanıtıyorum","Sayılar 0 – 10","Sayılar 11 – 1.000","Renkler","Haftanın günleri","Aylar","Aile","Ben, sen, o (to be)","Benim, senin, onun (my, your)","Evdeki eşyalar","Yiyecek ve içecek","İlk fiiller","Sorular: ne, nerede, ne zaman","Saat","Zıt anlamlar: büyük – küçük","Yardım için cümleler","İlk cümlelerim"],

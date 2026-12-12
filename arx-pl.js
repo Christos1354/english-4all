@@ -12,7 +12,7 @@ nl:"Następna lekcja:",aq:"🔄 Ćwicz jeszcze raz",al:"📖 Przeczytaj lekcję 
 lis1:"Posłuchaj",sm:"Mniejsze litery",bg:"Większe litery",voice:"Głos",vT:"🗣️ Głos lektora",sp:"Tempo mowy",
 s1:"🐢 Bardzo wolno",s2:"Wolno",s3:"Normalnie",s4:"🐇 Szybko",vP:"Naciśnij głos, aby go posłuchać. Zostaje ostatnio wybrany.",
 noV:"Na tym urządzeniu nie znaleziono angielskich głosów.",cl:"Zamknij",
-dT:"💛 Wsparcie",dX:"Ta aplikacja jest darmowa dla wszystkich, bez reklam. Jeśli ci pomogła i chcesz, by dalej istniała i rosła, mała darowizna bardzo pomaga.<br><br>Gest miłości, z obfitości twojego serca.",dTh:"Dziękujemy z całego serca 💛",
+dTh:"Dziękujemy z całego serca 💛",
 intro:"Angielski od zera: 20 krótkich lekcji z dźwiękiem, wymową i ćwiczeniami. Za darmo, bez rejestracji, bez reklam.",
 ver:"Novice – Początkujący · Angielski w 5 minut · Wersja {0}"},
 t:["Alfabet angielski","Powitania","Grzeczność: proszę, dziękuję","Przedstawiam się","Liczby 0 – 10","Liczby 11 – 1000","Kolory","Dni tygodnia","Miesiące","Rodzina","Ja jestem, ty jesteś (to be)","Mój, twój, jego (my, your)","Rzeczy w domu","Jedzenie i picie","Pierwsze czasowniki","Pytania: co, gdzie, kiedy","Godzina","Przeciwieństwa: duży – mały","Zwroty, gdy potrzebujesz pomocy","Moje pierwsze zdania"],
